@@ -1,0 +1,24 @@
+2026/05/22-12:38:09.635 38f4 Reusing MANIFEST C:\Users\Abhishek\Desktop\hiring Assingnment\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/22-12:38:09.636 38f4 Recovering log #204
+2026/05/22-12:38:09.717 38f4 Reusing old log C:\Users\Abhishek\Desktop\hiring Assingnment\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000204.log 
+2026/05/22-12:38:13.777 38f4 Level-0 table #215: started
+2026/05/22-12:38:13.814 38f4 Level-0 table #215: 1186347 bytes OK
+2026/05/22-12:38:13.816 38f4 Delete type=0 #204
+2026/05/22-12:38:13.820 38f4 Compacting 1@1 + 7@2 files
+2026/05/22-12:38:13.911 38f4 Generated table #216@1: 64131 keys, 2225018 bytes
+2026/05/22-12:38:13.946 38f4 Generated table #217@1: 2656 keys, 2159580 bytes
+2026/05/22-12:38:13.994 38f4 Generated table #218@1: 15933 keys, 2210480 bytes
+2026/05/22-12:38:14.046 38f4 Generated table #219@1: 16164 keys, 2168718 bytes
+2026/05/22-12:38:14.136 38f4 Generated table #220@1: 88576 keys, 2235701 bytes
+2026/05/22-12:38:14.225 38f4 Generated table #221@1: 105533 keys, 2256356 bytes
+2026/05/22-12:38:14.264 38f4 Generated table #222@1: 42717 keys, 1045913 bytes
+2026/05/22-12:38:14.265 38f4 Compacted 1@1 + 7@2 files => 14301766 bytes
+2026/05/22-12:38:14.267 38f4 compacted to: files[ 0 0 8 0 0 0 0 ]
+2026/05/22-12:38:14.267 38f4 Delete type=2 #206
+2026/05/22-12:38:14.267 38f4 Delete type=2 #207
+2026/05/22-12:38:14.267 38f4 Delete type=2 #208
+2026/05/22-12:38:14.267 38f4 Delete type=2 #209
+2026/05/22-12:38:14.267 38f4 Delete type=2 #210
+2026/05/22-12:38:14.268 38f4 Delete type=2 #211
+2026/05/22-12:38:14.268 38f4 Delete type=2 #212
+2026/05/22-12:38:14.268 38f4 Delete type=2 #215
